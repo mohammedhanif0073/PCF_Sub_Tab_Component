@@ -1,0 +1,14 @@
+{
+    "extends": "./node_modules/pcf-scripts/tsconfig_base.json",
+    "compilerOptions": {
+        "jsx": "react-jsx",
+        "esModuleInterop": true,
+        "noImplicitAny": true,
+        "strict": true,
+        "noUnusedLocals": false, // Don't warn about unused variables
+        "noUnusedParameters": false, // Don't warn about unused function parameters
+        "typeRoots": [
+            "node_modules/@types"
+        ]
+    }
+}
